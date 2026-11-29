@@ -1,0 +1,63 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker-compose.override.yml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testcontainers
+.testcontainers/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/*.local
+
+# Load tests
+load-tests/reports/
+
+# Coverage
+**/target/site/jacoco/
+**/target/coverage/
+**/coverage/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# IDEA run configurations
+.idea/runConfigurations/
+
+# Maven wrapper (optional - commit if you want)
+# .mvn/wrapper/maven-wrapper.jar
